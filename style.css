@@ -1,0 +1,47 @@
+:root {
+    --text-primary: #000000;
+    --color-light: #FFFFFF;
+    --color-accent: #EBF2FA;
+    --color-accent2: #1A5288;
+    --color-link: #003E7A;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+h1 {
+    color: var(--color-light);
+}
+h2, h3 {
+    color: var(--color-link);
+}
+
+.phone, .location, .links {
+    color: var(--color-light);
+}
+
+.nav-bar {
+    background-color: var(--color-link);
+}
+
+.search {
+    background-color: var(--color-accent2);
+    color: var(--color-light);
+}
+
+.col-4 {
+    background-color: var(--color-accent)
+}
+
+.btn {
+    background-color: var(--color-link);
+}
+
+.link {
+    color: var(--color-link);
+}
+
+.btn-check:checked + .btn, .btn.active, .btn.show, .btn:first-child:active, :not(.btn-check) + .btn:active, .btn:hover {
+    color: var(--color-link);
+}

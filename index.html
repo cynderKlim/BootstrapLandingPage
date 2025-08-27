@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-Week Terms</title>
+    <!-- favicons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="nav-bar">
+        <header class="container-xxl bd-gutter flex-wrap flex-lg-nowrap">
+            <nav class="container-xxl bd-gutter d-flex justify-content-end">
+                <a href="#" class="links" style="padding-right:1em; text-decoration:none;">MyWCTC</a> <a href="#"
+                    class="links" style="padding-right:1em; text-decoration:none;">Current Students</a> <a href="#"
+                    class="links" style="padding-right:1em; text-decoration:none;">Alumni</a>
+                <input id="search-bar" type="search" class="search" placeholder="Search" aria-label="Search"
+                    style="border:none; padding-left:1em; padding-top:0.2em; padding-bottom:0.2em;">
+                <button type="button" class="search" data-mdb-ripple-init style="border:none; padding-right:1em;">
+                    <i class="bi bi-search"></i>
+                </button>
+            </nav>
+        </header>
+    </div>
+    <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+        <div class="row row-cols-6">
+            <div class="col">
+                <a href="#"><img src="waukesha_logo.svg" class="img-float d-flex justify-content-start"
+                        alt="Waukesha Logo 2"></a>
+            </div>
+            <div class="col">
+                <div class="dropdown my-4">
+                    <button class="btn btn-secondary dropdown-toggle bg-transparent link border-0 text-uppercase"
+                        type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" data-bs-auto-close="true"
+                        aria-expanded="false">
+                        <strong>Academics</strong>
+                    </button>
+                    <div class="dropdown-menu rounded-0 bg-white border-0" aria-labelledby="dropdownMenuButton"
+                        style="min-width: 800px;">
+                        <div class="row rounded-0">
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Academic Programs</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Academic Calendar</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Continuing Education & Training
+                                        Courses</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Course
+                                    Search</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Register for
+                                    Courses</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Graduation and
+                                        Commencement</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Request a WCTC
+                                        Transcript</strong></a>
+                            </div>
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>High School Dual
+                                        Credit</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">WCTC
+                                    Excelerate</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Dual
+                                    Enrollment
+                                    Academy</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Start College
+                                    Now</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Transcripted
+                                    Credit/Advanced Standing</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Youth
+                                    Apprenticeships</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>High School
+                                        Completion</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>English as a Second
+                                        Language</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Integrated Education &
+                                        Training</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Pretech for IT
+                                    Support</a>
+                            </div>
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Academic Resources</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Testing
+                                    Services</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Academic
+                                    Support</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Academic
+                                    Advising</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Student
+                                    Accessibility</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Change Your
+                                    Program</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Add, Drop or
+                                    Withdraw
+                                    from
+                                    Classes</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Online
+                                    Learning</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="dropdown my-4">
+                    <button class="btn btn-secondary dropdown-toggle bg-transparent link border-0 text-uppercase"
+                        type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" data-bs-auto-close="true"
+                        aria-expanded="false">
+                        <strong>Admissions</strong>
+                    </button>
+                    <div class="dropdown-menu rounded-0 bg-white border-0" aria-labelledby="dropdownMenuButton"
+                        style="min-width: 800px;">
+                        <div class="row rounded-0">
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Apply to WCTC</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Next Steps
+                                    After
+                                    You're Accepted</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Register for
+                                        Courses</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Course
+                                    Search</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">8-Week
+                                    Terms</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>New Student
+                                        Orientation</strong></a>
+                            </div>
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Tuition and Aid</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Financial
+                                    Aid</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Dual
+                                    Enrollment
+                                    Academy</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Enrollment
+                                        Counseling</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Visit WCTC</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Open House</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Campus
+                                    Maps</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Admission
+                                    Accomplished</a>
+                            </div>
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Earning Credit for Prior
+                                        Learning</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Transfer Students</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Homeschooled
+                                        Students</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>International
+                                        Students</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Veterans</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Students with
+                                        Disabilities</strong></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="dropdown my-4">
+                    <button class="btn btn-secondary dropdown-toggle bg-transparent link border-0 text-uppercase"
+                        type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" data-bs-auto-close="true"
+                        aria-expanded="false">
+                        <strong>Campus Life</strong>
+                    </button>
+                    <div class="dropdown-menu rounded-0 bg-white border-0" aria-labelledby="dropdownMenuButton"
+                        style="min-width: 800px;">
+                        <div class="row rounded-0">
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Events Calendar</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Admission
+                                    Accomplished</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Bookstore</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>WCTC Library</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Career Connections</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Dining</strong></a>
+                            </div>
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Activities and
+                                        Organizations</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Student
+                                    Clubs</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Student
+                                    Leadership Council</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Study
+                                    Abroad</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">WCTC
+                                    Esports</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Student
+                                    Mentoring Program</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>College Safety and
+                                        Security</strong></a>
+                            </div>
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Wellness and
+                                        Support</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Mental Health
+                                    Counseling</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Fitness at
+                                    WCTC</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Campus
+                                    Cupboard</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Child
+                                    Development Center</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Campus Maps</strong></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="dropdown my-4">
+                    <button class="btn btn-secondary dropdown-toggle bg-transparent link border-0 text-uppercase"
+                        type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" data-bs-auto-close="true"
+                        aria-expanded="false">
+                        <strong>Community</strong>
+                    </button>
+                    <div class="dropdown-menu rounded-0 bg-white border-0" aria-labelledby="dropdownMenuButton"
+                        style="min-width: 800px;">
+                        <div class="row rounded-0">
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Continuing Education &
+                                        Training Courses</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Business
+                                        Resources</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Corporate
+                                    Training Center</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Hire WCTC
+                                    Talent</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Facility
+                                        Rentals</strong></a>
+                            </div>
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Student Provided
+                                        Services</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Style &
+                                    Class Salon and Spa</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">The
+                                    Classic Room and Classic Bistro</a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Dental
+                                    Hygiene Clinic</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>High School Counselor
+                                        Hub</strong></a>
+                            </div>
+                            <div class="col-4 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Child Development
+                                        Center</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>English as a Second
+                                        Language</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>High School
+                                        Completion</strong></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="dropdown my-4">
+                    <button class="btn btn-secondary dropdown-toggle bg-transparent link border-0 text-uppercase"
+                        type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" data-bs-auto-close="true"
+                        aria-expanded="false">
+                        <strong>About</strong>
+                    </button>
+                    <div class="dropdown-menu rounded-0 bg-white border-0" aria-labelledby="dropdownMenuButton"
+                        style="min-width: 800px;">
+                        <div class="row rounded-0">
+                            <div class="col-6 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Leadership</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">District
+                                    Board</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>WCTC Foundation</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Accreditation</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Critical Life
+                                        Skills</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Institutional
+                                        Effectiveness</strong></a>
+                            </div>
+                            <div class="col-6 bg-transparent">
+                                <a class="dropdown-item text-wrap link" href="#"><strong>WCTC Newsroom</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Campus & Academic
+                                        Policies</strong></a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Publications</strong></a>
+                                <a class="dropdown-item text-wrap link" style="margin-left:1em;" href="#">Current
+                                    Catalog</a>
+                                <a class="dropdown-item text-wrap link" href="#"><strong>Forms</strong></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex bg-image img-fluid align-items-center filter"
+        style="background-image:url('student-studying-at-computer-h.jpg'); height:525px; background-size:cover; background-position:center;">
+        <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+            <h1><strong>8-Week Terms</strong></h1>
+        </div>
+    </div>
+    <div class="bg-image" style="background-image:url('NWS-Stripe-Texture.jpg'); padding-top:1em; padding-bottom:1em;">
+        <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+            <p><a href="#" class="link" style="text-decoration:none;">Waukesha County Technical College</a> > <a
+                    href="#" class="link" style="text-decoration:none;">Academics</a> > <a href="#" class="link"
+                    style="text-decoration:none;">Continuing
+                    Education & Training Courses</a> > 8-Week Terms</p>
+            <h2>Year-Round Learning</h2>
+            <p>Our year-round calendar is designed with your busy life in mind. Most WCTC classes are offered in
+                convenient
+                8-week terms, meaning you can complete more credits each semester, earn your degree faster and
+                start
+                your
+                career sooner. We encourage our students to take a course load that works for them, whether that
+                is
+                full-time, part-time or just one class at a time.</p>
+        </div>
+    </div>
+    <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+        <h2>How 8-Week Terms Work</h2>
+        <p>An 8-week course is an accelerated equivalent to traditional 16-week courses. This format allows you
+            to
+            focus
+            on fewer classes at a time while earning the same number of total credits over a traditional college
+            semester.</p>
+        <ul>
+            <li>Spend the same number of hours engaging with instructors and classmates but in fewer weeks.</li>
+            <li>Courses may be offered in person, online or hybrid. Learn more about <a href="#" class="link">class
+                    formats</a>.</li>
+            <li>While the vast majority of WCTC classes are 8 weeks long, some programs may include shorter or
+                longer
+                courses. Review your <a href="#" class="link">academic plan</a> for program specifics.</li>
+        </ul>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-8">
+                <img src="8-week-graphic.jpg" class="img-fluid" alt="8-week graphic">
+            </div>
+            <div class="col-4 d-flex align-items-center">
+                <p>8-week terms are offered year-round. Classes start in <strong>January, March, June,
+                        August</strong>
+                    and <strong>October</strong>.
+                    <button type="button" class="btn btn-primary btn-lg rounded-0 border-0" style="margin-top:1em;">View
+                        Academic Calendar ></button>
+                </p>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+        <h5><strong>Helpful Resources</strong></h5>
+        <p class="d-flex align-items-center"><i class="bi bi-check-circle-fill link"
+                style="font-size:2em; padding-right:0.2em;"></i> <strong><a href="#" class="link"
+                    style="text-decoration:none">Frequently Asked
+                    Questions</strong></a> <i class="bi bi-check-circle-fill link"
+                style="font-size:2em; padding-left:0.2em; padding-right:0.2em;"></i> <strong><a href="#" class="link"
+                    style="text-decoration:none">Academic Calendar</strong></a> <i class="bi bi-check-circle-fill link"
+                style="font-size:2em; padding-left:0.2em; padding-right:0.2em;"></i>
+            <strong><a href="#" class="link" style="text-decoration:none">Class Formats</strong></a> <i
+                class="bi bi-check-circle-fill link"
+                style="font-size:2em; padding-left:0.2em; padding-right:0.2em;"></i> <strong><a href="#" class="link"
+                    style="text-decoration:none">Course
+                    Search</strong></a> <i class="bi bi-check-circle-fill link"
+                style="font-size:2em; padding-left:0.2em; padding-right:0.2em;"></i> <strong><a href="#" class="link"
+                    style="text-decoration:none">Academic Support</strong></a>
+        </p>
+    </div>
+    <div class="bg-image"
+        style="background-image:url('NWS-Stripe-Texture.jpg'); padding-top:1em; padding-bottom:1em; margin-top:4em;">
+        <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+            <div class="text-center" style="padding-bottom:1em;">
+                <h3>Upcoming Dates</h3>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 g-0 d-flex justify-content-between">
+                <div class="card mb-3 rounded-0 border-0" style="max-width:600px; margin-left: 1em; cursor: pointer;"
+                    onclick="window.location='#'">
+                    <div class="row g-0 gx-3">
+                        <div class="col-md-5">
+                            <img src="events-default.jpg" class="card-img-left img-fluid image-responsive"
+                                style="height: 16rem" alt="Events Graphic Default">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title"><a href="#" class="link">Labor Day Holiday</a></h5>
+                                <p class="card-text" style="font-size: 1.07rem;">Campuses Closed</p>
+                                <p class="card-text">WCTC campuses will be closed on Monday, September 1. Enjoy the
+                                    holiday!
+                                </p>
+                                <p class="card-text"><i class="bi bi-calendar-check-fill"></i> Monday, September 1,
+                                    2025
+                                </p>
+                                <p class="card-text"><i class="bi bi-clock-fill"></i> All Day</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card mb-3 rounded-0 border-0" style="max-width:600px; margin-left: 1em; cursor: pointer;"
+                    onclick="window.location='#'">
+                    <div class="row g-0 gx-3">
+                        <div class="col-md-5">
+                            <img src="events-default.jpg" class="card-img-left img-fluid image-responsive"
+                                style="height: 16rem" alt="Events Graphic Default">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title"><a href="#" class="link">Last day of Fall Term 1</a></h5>
+                                <p class="card-text">The last day of Fall Term 1 is Sunday, October 12.</p>
+                                <p class="card-text"><i class="bi bi-calendar-check-fill"></i> Sunday, October 12,
+                                    2025
+                                </p>
+                                <p class="card-text"><i class="bi bi-clock-fill"></i> All Day</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card mb-3 rounded-0 border-0" style="max-width:600px; margin-left: 1em; cursor: pointer;"
+                    onclick="window.location='#'">
+                    <div class="row g-0 gx-3">
+                        <div class="col-md-5">
+                            <img src="fall.jpg" class="card-img-left img-fluid image-responsive" style="height: 16rem"
+                                alt="Events Graphic Default">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title"><a href="#" class="link">Fall Break</a></h5>
+                                <p class="card-text">No classes will be held during the week of October 13-19. Enjoy
+                                    your
+                                    break!
+                                </p>
+                                <p class="card-text"><i class="bi bi-calendar-check-fill"></i> Monday, October 13,
+                                    2025
+                                    to
+                                    Sunday, October 19, 2025</p>
+                                <p class="card-text"><i class="bi bi-clock-fill"></i> All Day</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card mb-3 rounded-0 border-0" style="max-width: 600px; margin-left: 1em; cursor: pointer;"
+                    onclick="window.location='#'">
+                    <div class="row g-0 gx-3">
+                        <div class="col-md-5">
+                            <img src="events-default.jpg" class="card-img-left img-fluid image-responsive"
+                                style="height: 16rem" alt="Events Graphic Default">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title"><a href="#" class="link">Grades posted for Fall Term 1</a>
+                                </h5>
+                                <p class="card-text">Fall Term 1 grades are posted by noon on Wednesday, October 15.
+                                </p>
+                                <p class="card-text"><i class="bi bi-calendar-check-fill"></i> Wednesday, October
+                                    15,
+                                    2025
+                                </p>
+                                <p class="card-text"><i class="bi bi-clock-fill"></i> All Day</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+            <p class="text-end"><a href="#" class="link">View Academic Calendar</a></p>
+
+        </div>
+    </div>
+
+    <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+        <h4>Frequently Asked Questions</h4>
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button text-uppercase collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                        How does this affect my financial aid?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Financial aid will continue to be awarded based on how many credits you take each
+                            semester. In order to be eligible for financial aid, program students should register
+                            for both
+                            8-week terms in a given semester at the same time. For example, you will need to
+                            register for
+                            both Fall 1 and 2 to have the equivalent of a full-time credit load.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button text-uppercase collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        How does this affect course registration?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>During the fall and spring semesters, be sure to register for both 8-week terms (e.g.
+                            Fall 1 and Fall 2) at the same time. This will help keep you on track for the most
+                            efficient
+                            course sequence to complete your program.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button text-uppercase collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        When should I buy textbooks and other materials?
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Keep in mind, financial aid is only available in the Bookstore during August, January and
+                            June. You should purchase your books and other required materials for <strong>both
+                                8-week terms at the beginning of each semester.</strong></p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button text-uppercase collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        Will I spend the same amount of time in class?
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>You can expect the total class time to be the same in an 8-week course as in a
+                            traditional 16-week course. This may come in the form of more online work and/or longer
+                            individual class meeting times.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button text-uppercase collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                        Is class workload affected by the 8-week format?
+                    </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Instructors have redesigned course assignments and assessments so that you can learn the
+                            same material more efficiently, with a reasonable amount of take-home work. If you are a
+                            full-time student, your workload may feel more manageable, because you will have fewer
+                            courses to concentrate on at one time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bg-image" style="background-image:url('NWS-Stripe-Texture.jpg'); padding-top:1em; padding-bottom:1em;">
+        <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+            <h3>Tips for Success in 8-Week Courses</h3>
+            <p>We understand that 8-week terms may be different from what you've experienced in the past. Here are
+                some
+                tips
+                to help you succeed:</p>
+            <div class="row">
+                <div class="col">
+                    <h5><strong>Preparation and Study Habits</strong></h5>
+                    <ul style="margin-left: 2em;">
+                        <li>Check your email and Canvas regularly.</li>
+                        <li>Purchase any required supplies and materials by the first week of class.</li>
+                        <li>Log into Canvas one to two days before your first scheduled class meeting to review the
+                            course syllabus and expectations.</li>
+                        <li>Pay attention to assignments that may have specific due dates throughout the week, such as
+                            discussion boards.</li>
+                        <li>Plan your daily and weekly tasks and allocate enough time for studying, reviewing and
+                            completing assignments.</li>
+                        <li>Connect with your instructor if there's content you don't understand. Seek out peer support
+                            or tutoring if needed.</li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h5><strong>Communication and Relationships</strong></h5>
+                    <ul style="margin-left: 2em;">
+                        <li>Ask questions early about major assignments. Don't wait until the last minute.</li>
+                        <li>Work to build relationships with students and the instructor early in the class.</li>
+                        <li>Take care of your well-being, and take breaks when you need them.</li>
+                    </ul>
+                    <h5><strong>Scheduling</strong></h5>
+                    <ul>
+                        <li>Follow the academic plan outlined for your program; don't exceed the recommended number of
+                            courses/credits in an 8-week term.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="bg-image" style="background-image:url('footer_bg.jpg'); padding-top:1em; padding-bottom:1em;">
+            <div class="container text-center">
+                <div class="row">
+                    <div class="col text-start">
+                        <img src="waukesha_logo2.svg" alt="WCTC Logo" style="width:16rem; padding-bottom:2em;">
+                        <p class="phone"><strong><i class="bi bi-phone" style="font-size:2em;"></i></strong> <a
+                                href="tel:2626915566" class="phone">262.691.5566</a><br>
+                            Wisconsin Relay System: 711</p>
+                        <p class="location"><strong><i class="bi bi-geo-alt-fill" style="font-size:2em;"></i></strong>
+                            <a href="#" class="location">800 Main Street, Pewaukee, WI 53072</a>
+                        </p>
+                    </div>
+                    <div class="col">
+                        <div class="d-grid gap-2">
+                            <button type="button" class="btn btn-outline-light bg-transparent rounded-0"
+                                style="text-transform:uppercase;">Contact
+                                Us</button>
+                            <button type="button" class="btn btn-outline-light bg-transparent rounded-0"
+                                style="text-transform:uppercase;">WCTC Foundation</button>
+                            <button type="button" class="btn btn-outline-light bg-transparent rounded-0"
+                                style="text-transform:uppercase;">WCTC Careers</button>
+                            <button type="button" class="btn btn-outline-light bg-transparent rounded-0"
+                                style="text-transform:uppercase;">District Board</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="d-flex align-items-center justify-content-evenly">
+                            <a href="#"><i class="bi bi-facebook links" style="font-size:2em;"></i></a> <a href="#"><i
+                                    class="bi bi-instagram links" style="font-size:2em;"></i></a> <a href="#"><i
+                                    class="bi bi-youtube links" style="font-size:2em;"></i></a> <a href="#"><i
+                                    class="bi bi-linkedin links" style="font-size:2em;"></i></a>
+                        </div>
+                        <div class="d-flex align-items-end justify-content-evenly">
+                            <img src="wtcs-member-logo.png" alt="WTCS Member Logo"
+                                style="width:10rem; padding-top:2em;"><img src="hlc-logo.png" alt="HLC Logo"
+                                style="width:8rem; padding-top:2em;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+                <div class="container text-center">
+                    <div class="row">
+                        <div class="col text-end">
+                            <p><a href="#" class="links">Legal</a></p>
+                        </div>
+                        <div class="col text-start">
+                            <p><a href="#" class="links">Site Map</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-xxl bd-gutter mt-3 my-md-4 bd-layout">
+            <p style="font-size: small;">© 2025 Waukesha County Technical College</p>
+        </div>
+    </footer>
+</body>
+
+</html>
